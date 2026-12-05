@@ -9,6 +9,14 @@
         "category": "Administration",
         "versions": [
             {
+                "version": "2.0.0.0",
+                "changelog": "- Fixed: Uncaught TypeError: can't access property \"preventDefault\", e is undefined",
+                "targetAbi": "12.0",
+                "sourceUrl": "https://github.com/zachjmurphy1/Webhook-Enhanced/releases/download/v3/webhook-enhanced_2.0.0.0.zip",
+                "checksum": "593d5d8465fd8833758d15cc29eb0e77",
+                "timestamp": "2026-12-05T22:30:52Z"
+            },
+            {
                 "version": "1.0.0.0",
                 "changelog": "- Add Live TV (IPTV) playback notifications (EnableLiveTv, IsLiveTv template flag) @torhve\n- Unstable: Update to latest Jellyfin preview packages (#387) @crobibero, @jellyfin-bot\n- Construct SMTP addresses by parsing (#324) @andrasmaroy\n- Fix color formatting in Discord template (#390) @espdesign",
                 "targetAbi": "12.0",
@@ -27,14 +35,14 @@
         "category": "MoviesAndShows",
         "imageUrl": "https://raw.githubusercontent.com/zachjmurphy1/Intro-Enhanced/refs/heads/main/.github/assets/Intro-Enhanced.png",
         "versions": [
-        {
-            "version": "5.0.0.0",
-            "changelog": "- Jellyfin 12 support (.NET 10)\n- Automatic and safe database migration without data loss\n- GUID-preserving intro recovery\n- Database sync status detection banner in settings",
-            "targetAbi": "12.0.0.0",
-            "sourceUrl": "https://github.com/zachjmurphy1/Intro-Enhanced/releases/download/v1/intro-enhanced_5.0.0.0.zip",
-            "checksum": "642d6a894e980f7fced75d8ad3502eec",
-            "timestamp": "2026-12-05T22:04:51Z"
-        }
+            {
+                "version": "5.0.0.0",
+                "changelog": "- Jellyfin 12 support (.NET 10)\n- Automatic and safe database migration without data loss\n- GUID-preserving intro recovery\n- Database sync status detection banner in settings",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/zachjmurphy1/Intro-Enhanced/releases/download/v1/intro-enhanced_5.0.0.0.zip",
+                "checksum": "642d6a894e980f7fced75d8ad3502eec",
+                "timestamp": "2026-12-05T22:04:51Z"
+            }
         ]
     }
 ]
