@@ -1,0 +1,40 @@
+[
+    {
+        "guid": "fd4a0d69-691b-4698-b965-301c8e9b3694",
+        "name": "Webhook Enhanced",
+        "description": "Sends notifications to various platforms & services via webhooks.\n",
+        "overview": "Sends notifications to various platforms & services via webhooks.",
+        "owner": "Zach J Murphy",
+        "imageUrl": "https://raw.githubusercontent.com/zachjmurphy1/Webhook-Enhanced/refs/heads/main/.github/assets/Webhook-Enhanced.png",
+        "category": "Administration",
+        "versions": [
+            {
+                "version": "1.0.0.0",
+                "changelog": "- Add Live TV (IPTV) playback notifications (EnableLiveTv, IsLiveTv template flag) @torhve\n- Unstable: Update to latest Jellyfin preview packages (#387) @crobibero, @jellyfin-bot\n- Construct SMTP addresses by parsing (#324) @andrasmaroy\n- Fix color formatting in Discord template (#390) @espdesign",
+                "targetAbi": "12.0",
+                "sourceUrl": "https://github.com/zachjmurphy1/Webhook-Enhanced/releases/download/v2/webhook-enhanced_1.0.0.0.zip",
+                "checksum": "9137a4374f8620d9e2a31203b56b810a",
+                "timestamp": "2026-12-05T21:37:10Z"
+            }
+        ]
+    },
+    {
+        "guid": "1da919f5-19a8-406b-aeeb-4be492fd2300",
+        "name": "Intro Enhanced",
+        "description": "Play local intro videos and pre-rolls before media with an advanced sequential rule engine, percentage chances, and date/library filters.",
+        "overview": "Display flashy local intros and pre-rolls before media with an advanced sequential rule engine.",
+        "owner": "Zach J Murphy",
+        "category": "MoviesAndShows",
+        "imageUrl": "https://raw.githubusercontent.com/zachjmurphy1/Intro-Enhanced/refs/heads/main/.github/assets/Intro-Enhanced.png",
+        "versions": [
+        {
+            "version": "5.0.0.0",
+            "changelog": "- Jellyfin 12 support (.NET 10)\n- Automatic and safe database migration without data loss\n- GUID-preserving intro recovery\n- Database sync status detection banner in settings",
+            "targetAbi": "12.0.0.0",
+            "sourceUrl": "https://github.com/zachjmurphy1/Intro-Enhanced/releases/download/v1/intro-enhanced_5.0.0.0.zip",
+            "checksum": "642d6a894e980f7fced75d8ad3502eec",
+            "timestamp": "2026-12-05T22:04:51Z"
+        }
+        ]
+    }
+]
